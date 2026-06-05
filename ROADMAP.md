@@ -1,6 +1,14 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+# 🗺️ Hoja de Ruta para VictorBot (Roadmap)
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
+
+## 📋 Tabla de Contenidos
+- [Fase 1: Configuración Base](#fase-1-configuración-del-entorno-y-estructura-base)
+- [Fase 2: Integración LLM](#fase-2-integración-del-núcleo-de-ia-llm)
+- [Fase 3: Gestión de Memoria](#fase-3-gestión-de-memoria-y-contexto)
+- [Fase 4: Implementación de RAG](#fase-4-implementación-de-rag-generación-aumentada-por-recuperación)
+- [Fase 5: Interfaz de Usuario](#fase-5-interfaz-de-usuario-ui)
+- [Fase 6: Despliegue](#fase-6-pruebas-refinamiento-y-despliegue)
 
 ## Fase 1: Configuración del Entorno y Estructura Base
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
@@ -43,3 +51,6 @@ Este documento detalla los pasos y módulos necesarios para llevar a VictorBot d
     - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
     - Pruebas de integración para verificar que todos los módulos funcionan juntos.
     - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+
+---
+[⬅️ Volver al Inicio](./README.md)
