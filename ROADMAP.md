@@ -5,8 +5,8 @@ Este documento detalla los pasos y módulos necesarios para llevar a VictorBot d
 ## Fase 1: Configuración del Entorno y Estructura Base
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
 - **Pasos:**
-    - Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
-    - Configurar archivos de gestión de dependencias (`requirements.txt` o `pyproject.toml`).
+    - [x] Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
+    - [ ] Configurar archivos de gestión de dependencias (`requirements.txt` o `pyproject.toml`).
     - Configurar variables de entorno (.env) para claves de API de forma segura.
 
 ## Fase 2: Integración del Núcleo de IA (LLM)
