@@ -1,45 +1,60 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+# 🗺️ Hoja de Ruta para VictorBot (Roadmap)
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
 
+## 📊 Progreso Actual: 8%
+<svg width="100%" height="20" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Barra de progreso al 8%">
+  <rect width="100%" height="20" fill="#eee" rx="10" />
+  <rect width="8%" height="20" fill="#4caf50" rx="10" />
+  <text x="50%" y="15" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">8% Completado</text>
+</svg>
+
+> *Nota: El progreso del 8% representa el 50% de la Fase 1 completado en un proyecto de 6 fases.*
+
+## 📋 Índice de Fases
+- [Fase 1: Configuración del Entorno](#fase-1)
+- [Fase 2: Integración del LLM](#fase-2)
+- [Fase 3: Gestión de Memoria](#fase-3)
+- [Fase 4: Implementación de RAG](#fase-4)
+- [Fase 5: Interfaz de Usuario](#fase-5)
+- [Fase 6: Despliegue](#fase-6)
+
+<a id="fase-1"></a>
 ## Fase 1: Configuración del Entorno y Estructura Base
-- **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
-- **Pasos:**
-    - Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
-    - Configurar archivos de gestión de dependencias (`requirements.txt` o `pyproject.toml`).
-    - Configurar variables de entorno (.env) para claves de API de forma segura.
+- [x] Inicializar el repositorio y definir la estructura de carpetas.
+- [x] Crear documentación base (`README.md`, `GUIA.md`, `ROADMAP.md`).
+- [ ] Configurar archivos de gestión de dependencias (`requirements.txt`).
+- [ ] Configurar variables de entorno (`.env`).
 
+<a id="fase-2"></a>
 ## Fase 2: Integración del Núcleo de IA (LLM)
-- **Objetivo:** Establecer la comunicación con el cerebro del bot.
-- **Pasos:**
-    - Implementar el cliente para el modelo de lenguaje (Gemini, OpenAI, etc.).
-    - Crear un módulo de procesamiento de mensajes que envíe prompts y reciba respuestas básicas.
-    - Definir el "System Prompt" inicial para establecer la personalidad y el propósito de VictorBot.
+- [ ] Implementar el cliente para el modelo (Gemini/OpenAI).
+- [ ] Crear módulo de procesamiento de mensajes.
+- [ ] Definir el "System Prompt" inicial.
 
+<a id="fase-3"></a>
 ## Fase 3: Gestión de Memoria y Contexto
-- **Objetivo:** Permitir que el bot "recuerde" lo que se dijo anteriormente en la conversación.
-- **Pasos:**
-    - Implementar un sistema de historial de chat (Chat History).
-    - Gestionar el límite de tokens para asegurar que el contexto no exceda la capacidad del modelo.
-    - Añadir persistencia básica para sesiones de usuario.
+- [ ] Implementar sistema de historial de chat.
+- [ ] Gestionar límite de tokens.
+- [ ] Añadir persistencia básica.
 
+<a id="fase-4"></a>
 ## Fase 4: Implementación de RAG (Generación Aumentada por Recuperación)
-- **Objetivo:** Darle al bot acceso a información específica y autoritativa (documentos técnicos, manuales).
-- **Pasos:**
-    - Configurar una base de datos vectorial (como ChromaDB, Pinecone o FAISS).
-    - Implementar el proceso de ingesta de documentos (PDF, texto, etc.) y su conversión a embeddings.
-    - Conectar la búsqueda semántica con el LLM para que las respuestas se basen en datos reales.
+- [ ] Configurar base de datos vectorial (ChromaDB).
+- [ ] Implementar ingesta de documentos y embeddings.
+- [ ] Conectar búsqueda semántica con el LLM.
 
+<a id="fase-5"></a>
 ## Fase 5: Interfaz de Usuario (UI)
-- **Objetivo:** Crear una forma amigable para que los usuarios interactúen con el bot.
-- **Pasos:**
-    - Desarrollar una interfaz web sencilla (usando Streamlit o un framework similar).
-    - Implementar componentes de chat (entrada de texto, burbujas de diálogo).
-    - Visualización de fuentes/referencias utilizadas por el RAG.
+- [ ] Desarrollar interfaz web con Streamlit.
+- [ ] Implementar componentes de chat.
+- [ ] Visualización de fuentes/referencias.
 
+<a id="fase-6"></a>
 ## Fase 6: Pruebas, Refinamiento y Despliegue
-- **Objetivo:** Asegurar la calidad y poner el bot a disposición de los usuarios.
-- **Pasos:**
-    - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
-    - Pruebas de integración para verificar que todos los módulos funcionan juntos.
-    - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+- [ ] Pruebas de integración.
+- [ ] Configurar CI/CD.
+- [ ] Despliegue en la nube.
+
+---
+[⬅️ Volver al README](README.md) | [📖 Ver Guía Técnica](GUIA.md) | [⬆️ Volver al índice](#índice-de-fases)
