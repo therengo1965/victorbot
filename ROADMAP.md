@@ -2,6 +2,14 @@
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
 
+## Progreso del Proyecto
+
+<svg width="200" height="20" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Progreso del proyecto: 8% (Fase 1 al 50%)"><rect width="200" height="20" rx="10" fill="#eee"/><rect width="16" height="20" rx="10" fill="#4caf50"/><text x="100" y="15" font-family="Arial" font-size="12" text-anchor="middle" fill="#333">8% (Fase 1)</text></svg>
+
+*Nota: La barra de progreso está integrada (inlined) para eliminar peticiones HTTP y mejorar el tiempo de carga.*
+
+---
+
 ## Fase 1: Configuración del Entorno y Estructura Base
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
 - **Pasos:**
