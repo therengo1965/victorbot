@@ -1,8 +1,12 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+# 📅 Hoja de Ruta para VictorBot (Roadmap)
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
 
-## Fase 1: Configuración del Entorno y Estructura Base
+---
+[🏠 Inicio](README.md) | [📘 Guía de Implementación](GUIA.md)
+---
+
+## Fase 1: Configuración del Entorno y Estructura Base (60% Completo)
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
 - **Pasos:**
     - Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
@@ -40,6 +44,9 @@ Este documento detalla los pasos y módulos necesarios para llevar a VictorBot d
 ## Fase 6: Pruebas, Refinamiento y Despliegue
 - **Objetivo:** Asegurar la calidad y poner el bot a disposición de los usuarios.
 - **Pasos:**
-    - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
-    - Pruebas de integración para verificar que todos los módulos funcionan juntos.
-    - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+    - [ ] Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
+    - [ ] Pruebas de integración para verificar que todos los módulos funcionan juntos.
+    - [ ] Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+
+---
+[⬆️ Volver al inicio](#-hoja-de-ruta-para-victorbot-roadmap)
