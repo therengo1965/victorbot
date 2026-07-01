@@ -1,6 +1,18 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+# Hoja de Ruta para VictorBot (Roadmap) 🧭
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
+
+## 📋 Resumen de Módulos Pendientes
+
+Para que VictorBot esté completamente operativo, faltan los siguientes **5 módulos clave**:
+
+1.  **🧠 Núcleo de IA (Fase 2):** Integración con el LLM (Gemini/OpenAI).
+2.  **💾 Memoria Contextual (Fase 3):** Capacidad para recordar la conversación.
+3.  **🔍 Recuperación RAG (Fase 4):** Acceso a documentos y base de conocimientos.
+4.  **🎨 Interfaz de Usuario (Fase 5):** Chat web amigable (Streamlit).
+5.  **⚙️ Operaciones y Despliegue (Fase 6):** Pruebas finales y puesta en producción.
+
+---
 
 ## Fase 1: Configuración del Entorno y Estructura Base
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
@@ -43,3 +55,6 @@ Este documento detalla los pasos y módulos necesarios para llevar a VictorBot d
     - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
     - Pruebas de integración para verificar que todos los módulos funcionan juntos.
     - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+
+---
+[🏠 Volver al Inicio](README.md) | [📘 Guía Técnica](GUIA.md)
