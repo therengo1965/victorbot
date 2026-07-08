@@ -1,0 +1,12 @@
+{
+  "name": "victorbot",
+  "version": "0.1.0",
+  "description": "Asistente inteligente con LLM y RAG",
+  "scripts": {
+    "lint": "echo 'No linting tool configured yet'",
+    "test": "echo 'No tests configured yet'"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
