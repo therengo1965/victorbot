@@ -1,5 +1,7 @@
 # Hoja de Ruta para VictorBot (Roadmap)
 
+<svg width="200" height="20" role="img" aria-label="Progreso: 17%"><title>Progreso: 17%</title><rect width="200" height="20" fill="#eee" rx="4"/><rect width="34" height="20" fill="#4caf50" rx="4"/><text x="100" y="15" fill="#333" font-size="12" text-anchor="middle">17%</text></svg>
+
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
 
 ## Fase 1: Configuración del Entorno y Estructura Base
