@@ -1,45 +1,70 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+[🏠 Inicio](README.md) | **📅 Hoja de Ruta** | [📘 Guía](GUIA.md)
+
+# Hoja de Ruta para VictorBot (Roadmap) 📅
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
 
-## Fase 1: Configuración del Entorno y Estructura Base
+**Progreso del Proyecto: 17%**
+
+<svg width="200" height="20" viewBox="0 0 200 20" role="img" aria-label="Progreso total: 17%"><title>Barra de progreso de VictorBot en 17%</title><rect width="200" height="20" fill="#eee" rx="4"/><rect width="34" height="20" fill="#4caf50" rx="4"/><text x="100" y="15" fill="#333" font-size="12" font-family="sans-serif" text-anchor="middle">17%</text></svg>
+
+*Nota: Fase 1 al 100%. El progreso total (17%) se calcula de forma ponderada sobre las 6 fases del proyecto.*
+
+---
+
+<a id="indice-fases"></a>
+📋 **Índice de Fases:** [Fase 1](#fase-1) | [Fase 2](#fase-2) | [Fase 3](#fase-3) | [Fase 4](#fase-4) | [Fase 5](#fase-5) | [Fase 6](#fase-6)
+
+<h2 id="fase-1">Fase 1: Configuración del Entorno y Estructura Base</h2>
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
 - **Pasos:**
     - Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
     - Configurar archivos de gestión de dependencias (`requirements.txt` o `pyproject.toml`).
     - Configurar variables de entorno (.env) para claves de API de forma segura.
 
-## Fase 2: Integración del Núcleo de IA (LLM)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-2">Fase 2: Integración del Núcleo de IA (LLM)</h2>
 - **Objetivo:** Establecer la comunicación con el cerebro del bot.
 - **Pasos:**
     - Implementar el cliente para el modelo de lenguaje (Gemini, OpenAI, etc.).
     - Crear un módulo de procesamiento de mensajes que envíe prompts y reciba respuestas básicas.
     - Definir el "System Prompt" inicial para establecer la personalidad y el propósito de VictorBot.
 
-## Fase 3: Gestión de Memoria y Contexto
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-3">Fase 3: Gestión de Memoria y Contexto</h2>
 - **Objetivo:** Permitir que el bot "recuerde" lo que se dijo anteriormente en la conversación.
 - **Pasos:**
     - Implementar un sistema de historial de chat (Chat History).
     - Gestionar el límite de tokens para asegurar que el contexto no exceda la capacidad del modelo.
     - Añadir persistencia básica para sesiones de usuario.
 
-## Fase 4: Implementación de RAG (Generación Aumentada por Recuperación)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-4">Fase 4: Implementación de RAG (Generación Aumentada por Recuperación)</h2>
 - **Objetivo:** Darle al bot acceso a información específica y autoritativa (documentos técnicos, manuales).
 - **Pasos:**
     - Configurar una base de datos vectorial (como ChromaDB, Pinecone o FAISS).
     - Implementar el proceso de ingesta de documentos (PDF, texto, etc.) y su conversión a embeddings.
     - Conectar la búsqueda semántica con el LLM para que las respuestas se basen en datos reales.
 
-## Fase 5: Interfaz de Usuario (UI)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-5">Fase 5: Interfaz de Usuario (UI)</h2>
 - **Objetivo:** Crear una forma amigable para que los usuarios interactúen con el bot.
 - **Pasos:**
     - Desarrollar una interfaz web sencilla (usando Streamlit o un framework similar).
     - Implementar componentes de chat (entrada de texto, burbujas de diálogo).
     - Visualización de fuentes/referencias utilizadas por el RAG.
 
-## Fase 6: Pruebas, Refinamiento y Despliegue
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-6">Fase 6: Pruebas, Refinamiento y Despliegue</h2>
 - **Objetivo:** Asegurar la calidad y poner el bot a disposición de los usuarios.
 - **Pasos:**
     - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
     - Pruebas de integración para verificar que todos los módulos funcionan juntos.
     - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+
+[⬆️ Volver al índice](#indice-fases)
