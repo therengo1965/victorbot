@@ -1,45 +1,84 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+[🏠 Inicio](README.md) | **📅 Hoja de Ruta** | [📘 Guía](GUIA.md)
 
-Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
+# Hoja de Ruta para VictorBot (Roadmap) 📅
 
-## Fase 1: Configuración del Entorno y Estructura Base
+## Resumen Ejecutivo
+VictorBot se encuentra actualmente en su fase inicial de desarrollo. Para alcanzar una funcionalidad mínima operativa (MVP), se requiere completar los siguientes módulos clave:
+
+1. **Módulo LLM:** El motor de razonamiento del bot.
+2. **Módulo de Memoria:** Persistencia del contexto de la conversación.
+3. **Módulo RAG:** Acceso a base de conocimientos externa.
+4. **Módulo UI:** Interfaz de usuario para interacción.
+
+**Progreso Total Estimado: 17%**
+
+<svg viewBox="0 0 200 20" role="img" aria-label="Progreso: 17%"><title>Progreso: 17%</title><rect width="200" height="20" fill="#eee" rx="4"/><rect width="34" height="20" fill="#4caf50" rx="4"/><text x="100" y="14" fill="#333" font-size="12" font-family="sans-serif" text-anchor="middle">17%</text></svg>
+
+*Nota: Fase 1 al 100%. El progreso total (17%) se calcula de forma ponderada sobre las 6 fases del proyecto.*
+
+---
+
+<h2 id="indice-fases">📋 Índice de Fases</h2>
+1. [Fase 1: Configuración del Entorno](#fase-1) - ✅ 100%
+2. [Fase 2: Integración del LLM](#fase-2) - ⏳ Pendiente
+3. [Fase 3: Gestión de Memoria](#fase-3) - ⏳ Pendiente
+4. [Fase 4: Implementación de RAG](#fase-4) - ⏳ Pendiente
+5. [Fase 5: Interfaz de Usuario (UI)](#fase-5) - ⏳ Pendiente
+6. [Fase 6: Pruebas y Despliegue](#fase-6) - ⏳ Pendiente
+
+---
+
+<h2 id="fase-1">Fase 1: Configuración del Entorno y Estructura Base</h2>
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
-- **Pasos:**
-    - Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
-    - Configurar archivos de gestión de dependencias (`requirements.txt` o `pyproject.toml`).
-    - Configurar variables de entorno (.env) para claves de API de forma segura.
+- **Estado:** ✅ Completado (100%)
+- [x] Inicializar el repositorio y definir la estructura de carpetas (`src`, `tests`, `docs`).
+- [x] Configurar diarios del agente (`.Jules/`).
+- [x] Configurar archivos de gestión de dependencias (`requirements.txt`).
+- [x] Configurar estructura para variables de entorno (`.env.example`).
 
-## Fase 2: Integración del Núcleo de IA (LLM)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-2">Fase 2: Integración del Núcleo de IA (LLM)</h2>
 - **Objetivo:** Establecer la comunicación con el cerebro del bot.
-- **Pasos:**
-    - Implementar el cliente para el modelo de lenguaje (Gemini, OpenAI, etc.).
-    - Crear un módulo de procesamiento de mensajes que envíe prompts y reciba respuestas básicas.
-    - Definir el "System Prompt" inicial para establecer la personalidad y el propósito de VictorBot.
+- **Estado:** ⏳ Pendiente
+- [ ] Implementar el cliente para el modelo de lenguaje (Gemini, OpenAI, etc.).
+- [ ] Crear un módulo de procesamiento de mensajes que envíe prompts y reciba respuestas básicas.
+- [ ] Definir el "System Prompt" inicial para establecer la personalidad y el propósito de VictorBot.
 
-## Fase 3: Gestión de Memoria y Contexto
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-3">Fase 3: Gestión de Memoria y Contexto</h2>
 - **Objetivo:** Permitir que el bot "recuerde" lo que se dijo anteriormente en la conversación.
-- **Pasos:**
-    - Implementar un sistema de historial de chat (Chat History).
-    - Gestionar el límite de tokens para asegurar que el contexto no exceda la capacidad del modelo.
-    - Añadir persistencia básica para sesiones de usuario.
+- **Estado:** ⏳ Pendiente
+- [ ] Implementar un sistema de historial de chat (Chat History).
+- [ ] Gestionar el límite de tokens para asegurar que el contexto no exceda la capacidad del modelo.
+- [ ] Añadir persistencia básica para sesiones de usuario.
 
-## Fase 4: Implementación de RAG (Generación Aumentada por Recuperación)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-4">Fase 4: Implementación de RAG (Generación Aumentada por Recuperación)</h2>
 - **Objetivo:** Darle al bot acceso a información específica y autoritativa (documentos técnicos, manuales).
-- **Pasos:**
-    - Configurar una base de datos vectorial (como ChromaDB, Pinecone o FAISS).
-    - Implementar el proceso de ingesta de documentos (PDF, texto, etc.) y su conversión a embeddings.
-    - Conectar la búsqueda semántica con el LLM para que las respuestas se basen en datos reales.
+- **Estado:** ⏳ Pendiente
+- [ ] Configurar una base de datos vectorial (como ChromaDB, Pinecone o FAISS).
+- [ ] Implementar el proceso de ingesta de documentos (PDF, texto, etc.) y su conversión a embeddings.
+- [ ] Conectar la búsqueda semántica con el LLM para que las respuestas se basen en datos reales.
 
-## Fase 5: Interfaz de Usuario (UI)
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-5">Fase 5: Interfaz de Usuario (UI)</h2>
 - **Objetivo:** Crear una forma amigable para que los usuarios interactúen con el bot.
-- **Pasos:**
-    - Desarrollar una interfaz web sencilla (usando Streamlit o un framework similar).
-    - Implementar componentes de chat (entrada de texto, burbujas de diálogo).
-    - Visualización de fuentes/referencias utilizadas por el RAG.
+- **Estado:** ⏳ Pendiente
+- [ ] Desarrollar una interfaz web sencilla (usando Streamlit o un framework similar).
+- [ ] Implementar componentes de chat (entrada de texto, burbujas de diálogo).
+- [ ] Visualización de fuentes/referencias utilizadas por el RAG.
 
-## Fase 6: Pruebas, Refinamiento y Despliegue
+[⬆️ Volver al índice](#indice-fases)
+
+<h2 id="fase-6">Fase 6: Pruebas, Refinamiento y Despliegue</h2>
 - **Objetivo:** Asegurar la calidad y poner el bot a disposición de los usuarios.
-- **Pasos:**
-    - Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
-    - Pruebas de integración para verificar que todos los módulos funcionan juntos.
-    - Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+- **Estado:** ⏳ Pendiente
+- [ ] Realizar pruebas de "Prompt Engineering" para evitar alucinaciones.
+- [ ] Pruebas de integración para verificar que todos los módulos funcionan juntos.
+- [ ] Configurar el despliegue automático (CI/CD) y el alojamiento en la nube.
+
+[⬆️ Volver al índice](#indice-fases)
