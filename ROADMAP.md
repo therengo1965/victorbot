@@ -1,6 +1,16 @@
-# Hoja de Ruta para VictorBot (Roadmap)
+[🏠 Inicio](README.md) | **📅 Hoja de Ruta** | [📘 Guía](GUIA.md)
+
+# Hoja de Ruta para VictorBot (Roadmap) 📅
 
 Este documento detalla los pasos y módulos necesarios para llevar a VictorBot desde su concepción hasta un estado funcional y operativo.
+
+**Progreso del Proyecto: 17%**
+
+<svg width="200" height="20" viewBox="0 0 200 20" role="img" aria-label="Progreso total: 17%"><title>Progreso total de VictorBot en 17%</title><rect width="200" height="20" fill="#eee" rx="4"/><rect width="34" height="20" fill="#4caf50" rx="4"/><text x="100" y="15" fill="#333" font-size="12" font-family="sans-serif" text-anchor="middle">17%</text></svg>
+
+*Nota: Fase 1 al 100%. El progreso total (17%) se calcula de forma ponderada sobre las 6 fases del proyecto.*
+
+---
 
 ## Fase 1: Configuración del Entorno y Estructura Base
 - **Objetivo:** Preparar el espacio de trabajo y las dependencias iniciales.
